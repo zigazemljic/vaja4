@@ -1,4 +1,4 @@
-
+import Storitve from './Storitve';
 function Dejavnost() {
   return (
     <main className="vsebina">
@@ -40,7 +40,7 @@ function Dejavnost() {
         <li>Preliv / Toner (Gloss): Poltrajnostno barvanje, ki lasem povrne sijaj, izboljša ton in nevtralizira neželene rumene odtenke.</li>
       </ul>
 
-      <div id="seznam-storitev"></div>
+      <Storitve />
 
       <p className="opomba">
         Pri svojem delu uporabljamo preverjene profesionalne proizvode.
