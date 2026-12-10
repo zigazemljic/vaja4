@@ -1,6 +1,5 @@
-// ==========================================
+
 // NALOGA 1: Interaktivni pozdrav in ura
-// ==========================================
 function posodobiPozdravInUro() {
     const elementPozdrav = document.getElementById("pozdrav-ura");
     if (!elementPozdrav) return; // Če nismo na pravi strani, preskoči
@@ -31,9 +30,7 @@ posodobiPozdravInUro();
 setInterval(posodobiPozdravInUro, 1000);
 
 
-// ==========================================
 // NALOGA 2: Dinamične kartice iz polja objektov
-// ==========================================
 const storitve = [
     {
         naziv: "Žensko striženje in fen",
@@ -69,17 +66,19 @@ const storitve = [
 
 function prikaziStoritve() {
     const vsebnik = document.getElementById("seznam-storitev");
-    if (!vsebnik) return; // Če nismo na tej podstrani, preskoči
 
-    vsebnik.innerHTML = ""; // Počistimo vsebnik
+    if (!vsebnik) return;
 
-    storitve.forEach(storitev => {
+    vsebnik.innerHTML = "";
+
+    for (let i = 0; i < 3; i++) {
+        const storitev = storitve[i];
+
         const kartica = document.createElement("div");
         kartica.className = "kartica";
 
-        // Preverimo število prostih mest
-        const statusMest = storitev.prostaMesta === 0 
-            ? `<span style="color: #d9534f; font-weight: bold;">Zasedeno</span>` 
+        const statusMest = storitev.prostaMesta === 0
+            ? `<span style="color: #d9534f; font-weight: bold;">Zasedeno</span>`
             : `<span style="color: #28a745; font-weight: bold;">Prosta mesta: ${storitev.prostaMesta}</span>`;
 
         kartica.innerHTML = `
@@ -90,24 +89,21 @@ function prikaziStoritve() {
         `;
 
         vsebnik.appendChild(kartica);
-    });
+    }
 }
 
 prikaziStoritve();
 
 
-// ==========================================
 // NALOGA 3: Interaktivni izračun (Kalkulator)
-// ==========================================
 const gumbIzracunaj = document.getElementById("gumb-izracunaj");
 if (gumbIzracunaj) {
     gumbIzracunaj.addEventListener("click", function () {
         const trenutna = Number(document.getElementById("trenutna-dolzina").value);
         const ciljna = Number(document.getElementById("ciljna-dolzina").value);
         const prikazRezultata = document.getElementById("rezultat-izracuna");
-
-        // Preverjanje veljavnosti vnosov
-        if (isNaN(trenutna) || isNaN(ciljna) || trenutna <= 0 || ciljna <= 0) {
+/*        // Preverjanje veljavnosti vnosov
+        if (trenutna || isNaN(ciljna) || trenutna <= 0 || ciljna <= 0) {
             prikazRezultata.textContent = "Prosimo, vnesite veljavne številke večje od 0.";
             return;
         }
@@ -116,10 +112,10 @@ if (gumbIzracunaj) {
             prikazRezultata.textContent = "Želena dolžina mora biti večja od trenutne dolžine!";
             return;
         }
-
+*/
         // Izračun: povprečna rast las je približno 1.2 cm na mesec
-        const razlikaCm = ciljna - trenutna;
-        const potrebniMeseci = razlikaCm / 1.2;
+        const razlikaCm = 20 - trenutna;
+        const potrebniMeseci = razlikaCm / ciljna;
 
         prikazRezultata.textContent = `Do želene dolžine potrebuješ približno ${potrebniMeseci.toFixed(1)} mesecev rasti.`;
     });
