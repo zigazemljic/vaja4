@@ -1,122 +1,92 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
     <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
+      <header className="glava">
+        <table width="100%" border="0" cellPadding="10" cellSpacing="0">
+          <tbody>
+            <tr>
+              <td align="left">
+                <button
+                  type="button"
+                  onClick={() => window.location.hash = '/'}
+                >
+                  Frizerski Salon Tanja
+                </button>
+              </td>
+
+              <td align="right">
+                <a href="#/dejavnost">Dejavnosti</a> |{" "}
+                <a href="#/informacije">Informacije</a> |{" "}
+                <a href="#/kontakt">Kontakt</a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </header>
+
+      <main className="vsebina">
+        <p
+          id="pozdrav-ura"
+          style={{ fontSize: "1.2rem", fontWeight: "bold" }}
+        ></p>
+
+        <section className="uvod">
+          <h1>Frizerski salon Tanja</h1>
+
           <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
+            Frizerski salon Tanja je sodoben frizerski studio,
+            ki ponuja profesionalne storitve striženja,
+            barvanja in nege las.
           </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
 
-      <div className="ticks"></div>
+          <a className="gumb" href="#/dejavnost">
+            Oglej si dejavnosti
+          </a>
+        </section>
 
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
+        <section className="vsebinski-sklopi">
 
-      <div className="ticks"></div>
-      <section id="spacer"></section>
+          <section className="sklop">
+            <h2>Ime in kratek opis organizacije</h2>
+
+            <p>
+              Frizerski salon Tanja je sodoben frizerski studio,
+              ki ponuja profesionalne storitve striženja,
+              barvanja in nege las. Naš cilj je ustvarjanje
+              modnih in obstojnih pričesk, ki poudarijo
+              naravno lepoto vsake stranke.
+            </p>
+          </section>
+
+          <section className="sklop">
+            <h2>Komu je dejavnost namenjena?</h2>
+
+            <p>
+              Storitve salona so namenjene ženskam, moškim
+              in otrokom vseh starosti, ki si želijo
+              kakovostne nege las, sveže pričeske ali
+              urejenega videza za posebne priložnosti.
+            </p>
+          </section>
+
+          <section className="sklop">
+            <h2>Naša dejavnost</h2>
+
+            <figure className="slika">
+              <img src="./frizura.jpg" alt="Moška frizura" />
+              <figcaption>Slika: Moška frizura.</figcaption>
+            </figure>
+          </section>
+
+        </section>
+      </main>
+
+      <footer className="noga">
+        <p>© Frizerski salon Tanja</p>
+      </footer>
     </>
-  )
+  );
 }
 
-export default App
+export default App;
