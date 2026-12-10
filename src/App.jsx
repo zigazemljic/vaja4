@@ -3,15 +3,13 @@ import { useState, useEffect } from 'react';
 import Dejavnost from './Dejavnost';
 import Informacije from './Informacije';
 import Kontakt from './Kontakt';
+import Pozdrav from './Pozdrav';
 
 function Domov() {
   return (
     <main className="vsebina">
 
-      <p
-        id="pozdrav-ura"
-        style={{ fontSize: "1.2rem", fontWeight: "bold" }}
-      ></p>
+      <Pozdrav />
 
       <section className="uvod">
         <h1>Frizerski salon Tanja</h1>
