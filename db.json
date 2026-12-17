@@ -1,0 +1,169 @@
+{
+  "storitve": [
+    {
+      "id": 1,
+      "naziv": "Žensko striženje in fen",
+      "opis": "Umivanje las, nega, striženje in oblikovanje pričeske.",
+      "kategorija": "Ženske frizure",
+      "cena": 30,
+      "slika": "/frizura2.jpg",
+      "razpolozljivo": true,
+      "prostaMesta": 3,
+      "trajanje": 45
+    },
+    {
+      "id": 2,
+      "naziv": "Moško klasično striženje",
+      "opis": "Hitro in natančno striženje s škarjami ali strojčkom.",
+      "kategorija": "Moške frizure",
+      "cena": 18,
+      "slika": "/frizura.jpg",
+      "razpolozljivo": true,
+      "prostaMesta": 5,
+      "trajanje": 30
+    },
+    {
+      "id": 3,
+      "naziv": "Barvanje narastka",
+      "opis": "Barvanje narastka in nega las.",
+      "kategorija": "Barvanje",
+      "cena": 45,
+      "slika": "/frizura2.jpg",
+      "razpolozljivo": false,
+      "prostaMesta": 0,
+      "trajanje": 60
+    },
+    {
+      "id": 4,
+      "naziv": "Prameni (Balayage)",
+      "opis": "Naravni prehodi svetlih pramenov z zaščito las.",
+      "kategorija": "Barvanje",
+      "cena": 75,
+      "slika": "/frizura2.jpg",
+      "razpolozljivo": true,
+      "prostaMesta": 1,
+      "trajanje": 120
+    },
+    {
+      "id": 5,
+      "naziv": "Svečana večerna pričeska",
+      "opis": "Oblikovanje pričeske za posebne priložnosti.",
+      "kategorija": "Ženske frizure",
+      "cena": 40,
+      "slika": "/frizura2.jpg",
+      "razpolozljivo": true,
+      "prostaMesta": 2,
+      "trajanje": 60
+    },
+    {
+      "id": 6,
+      "naziv": "Bob frizura",
+      "opis": "Moderno kratko ali srednje dolgo striženje.",
+      "kategorija": "Ženske frizure",
+      "cena": 35,
+      "slika": "/frizura2.jpg",
+      "razpolozljivo": true,
+      "prostaMesta": 4,
+      "trajanje": 45
+    },
+    {
+      "id": 7,
+      "naziv": "Pixie frizura",
+      "opis": "Kratka in moderna ženska pričeska.",
+      "kategorija": "Ženske frizure",
+      "cena": 28,
+      "slika": "/frizura2.jpg",
+      "razpolozljivo": true,
+      "prostaMesta": 3,
+      "trajanje": 35
+    },
+    {
+      "id": 8,
+      "naziv": "Poročna pričeska",
+      "opis": "Oblikovanje elegantne pričeske za poroko.",
+      "kategorija": "Ženske frizure",
+      "cena": 80,
+      "slika": "/frizura2.jpg",
+      "razpolozljivo": false,
+      "prostaMesta": 0,
+      "trajanje": 90
+    },
+    {
+      "id": 9,
+      "naziv": "Fade striženje",
+      "opis": "Postopen prehod med različnimi dolžinami las.",
+      "kategorija": "Moške frizure",
+      "cena": 22,
+      "slika": "/frizura.jpg",
+      "razpolozljivo": true,
+      "prostaMesta": 4,
+      "trajanje": 40
+    },
+    {
+      "id": 10,
+      "naziv": "Undercut",
+      "opis": "Kratko striženje ob straneh in daljši lasje na vrhu.",
+      "kategorija": "Moške frizure",
+      "cena": 20,
+      "slika": "/frizura.jpg",
+      "razpolozljivo": true,
+      "prostaMesta": 2,
+      "trajanje": 30
+    },
+    {
+      "id": 11,
+      "naziv": "Moderni Crop",
+      "opis": "Kratka teksturirana moška pričeska.",
+      "kategorija": "Moške frizure",
+      "cena": 25,
+      "slika": "/frizura.jpg",
+      "razpolozljivo": false,
+      "prostaMesta": 0,
+      "trajanje": 35
+    },
+    {
+      "id": 12,
+      "naziv": "Striženje in urejanje brade",
+      "opis": "Moško striženje in oblikovanje brade.",
+      "kategorija": "Moške frizure",
+      "cena": 32,
+      "slika": "/frizura.jpg",
+      "razpolozljivo": true,
+      "prostaMesta": 5,
+      "trajanje": 45
+    },
+    {
+      "id": 13,
+      "naziv": "Klasični prameni",
+      "opis": "Svetlenje posameznih pramenov las.",
+      "kategorija": "Barvanje",
+      "cena": 60,
+      "slika": "/frizura2.jpg",
+      "razpolozljivo": true,
+      "prostaMesta": 3,
+      "trajanje": 90
+    },
+    {
+      "id": 14,
+      "naziv": "Enobarvno barvanje",
+      "opis": "Barvanje celotnih las z izbranim odtenkom.",
+      "kategorija": "Barvanje",
+      "cena": 55,
+      "slika": "/frizura2.jpg",
+      "razpolozljivo": true,
+      "prostaMesta": 2,
+      "trajanje": 75
+    },
+    {
+      "id": 15,
+      "naziv": "Preliv in toner",
+      "opis": "Osvežitev barve in izboljšanje sijaja las.",
+      "kategorija": "Barvanje",
+      "cena": 35,
+      "slika": "/frizura2.jpg",
+      "razpolozljivo": false,
+      "prostaMesta": 0,
+      "trajanje": 45
+    }
+  ]
+}
