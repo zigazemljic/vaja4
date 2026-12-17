@@ -1,0 +1,132 @@
+.razdelek {
+  border-bottom: 2px solid var(--sekundarna);
+  padding-bottom: var(--razmik-majhen);
+  margin-top: var(--razmik-velik);
+}
+
+.seznam {
+  padding-left: var(--razmik-velik);
+}
+
+.seznam li {
+  margin-bottom: var(--razmik-majhen);
+}
+
+.slika {
+  margin: var(--razmik-srednji) 0;
+}
+
+.slika img {
+  display: block;
+  border-radius: 5px;
+}
+
+.slika figcaption {
+  font-size: 14px;
+  color: var(--besedilo);
+}
+
+.opomba {
+  margin-top: var(--razmik-velik);
+}
+
+.storitve-mreza {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.kartica {
+  background-color: white;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.kartica img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.kartica h3 {
+  color: var(--primarna);
+}
+
+.kartica:hover {
+  border-color: var(--primarna);
+}
+
+.filtri {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+  padding: 20px;
+  margin-bottom: 25px;
+  background-color: var(--sekundarna);
+  border-radius: 10px;
+}
+
+.filter-polje {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.filter-polje label {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.filter-polje input,
+.filter-polje select {
+  width: 100%;
+  padding: 10px;
+  font-size: 14px;
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+  background-color: white;
+}
+
+.filtri .gumb {
+  align-self: end;
+  min-height: 40px;
+  cursor: pointer;
+}
+
+.kartica-povezava {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+.podrobnosti {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-top: 30px;
+  padding: 25px;
+  background-color: var(--sekundarna);
+  border-radius: 12px;
+}
+
+.podrobnosti img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.podrobnosti h1 {
+  margin-top: 0;
+}
+
+@media (max-width: 768px) {
+  .podrobnosti {
+    grid-template-columns: 1fr;
+  }
+}

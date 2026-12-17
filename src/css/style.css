@@ -110,3 +110,7 @@ select:focus {
     font-size: 18px;
   }
 }
+
+.glava .gumb {
+  color: var(--nevtralna);
+}
