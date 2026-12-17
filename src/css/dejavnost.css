@@ -96,3 +96,37 @@
   min-height: 40px;
   cursor: pointer;
 }
+
+.kartica-povezava {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+.podrobnosti {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-top: 30px;
+  padding: 25px;
+  background-color: var(--sekundarna);
+  border-radius: 12px;
+}
+
+.podrobnosti img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.podrobnosti h1 {
+  margin-top: 0;
+}
+
+@media (max-width: 768px) {
+  .podrobnosti {
+    grid-template-columns: 1fr;
+  }
+}

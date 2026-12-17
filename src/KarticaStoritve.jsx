@@ -1,6 +1,12 @@
+import { Link } from 'react-router-dom';
+
 function KarticaStoritve({ storitev }) {
+
   return (
-    <div className="kartica">
+    <Link
+      to={`/storitve/${storitev.id}`}
+      className="kartica kartica-povezava"
+    >
 
       <img
         src={storitev.slika}
@@ -33,7 +39,11 @@ function KarticaStoritve({ storitev }) {
         </p>
       )}
 
-    </div>
+      <span className="gumb">
+        Več informacij
+      </span>
+
+    </Link>
   );
 }
 
