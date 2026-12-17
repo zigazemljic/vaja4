@@ -8,6 +8,7 @@ import Informacije from './Informacije';
 import Kontakt from './Kontakt';
 import PodrobnostiStoritve from './PodrobnostiStoritve';
 import Ponudba from './Ponudba';
+import Cenik from './Cenik';
 import Napaka404 from './Napaka404';
 
 function App() {
@@ -21,6 +22,8 @@ function App() {
         <Route path="/informacije" element={<Informacije />} />
         <Route path="/kontakt" element={<Kontakt />} />
         <Route path="/storitve/:id" element={<PodrobnostiStoritve />} />
+        <Route path="/cenik" element={<Cenik />} />
+        <Route path="/cenik" element={<Cenik />} />
         <Route path="*" element={<Napaka404 />} />
         <Route path="/storitve" element={<Ponudba />} />
       </Routes>
