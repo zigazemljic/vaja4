@@ -6,6 +6,7 @@ import Domov from './Domov';
 import Dejavnost from './Dejavnost';
 import Informacije from './Informacije';
 import Kontakt from './Kontakt';
+import Ponudba from './Ponudba';
 import Napaka404 from './Napaka404';
 
 function App() {
@@ -19,6 +20,7 @@ function App() {
         <Route path="/informacije" element={<Informacije />} />
         <Route path="/kontakt" element={<Kontakt />} />
         <Route path="*" element={<Napaka404 />} />
+        <Route path="/storitve" element={<Ponudba />} />
       </Routes>
 
       <Noga />

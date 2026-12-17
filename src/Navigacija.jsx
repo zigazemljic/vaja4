@@ -15,6 +15,7 @@ function Navigacija() {
             <td align="right">
               <Link to="/">Domov</Link> |
               <Link to="/dejavnost">Dejavnosti</Link> |
+              <Link to="/storitve">Storitve</Link> |
               <Link to="/informacije">Informacije</Link> |
               <Link to="/kontakt">Kontakt</Link>
             </td>

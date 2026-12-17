@@ -40,7 +40,7 @@ function Dejavnost() {
         <li>Preliv / Toner (Gloss): Poltrajnostno barvanje, ki lasem povrne sijaj, izboljša ton in nevtralizira neželene rumene odtenke.</li>
       </ul>
 
-      <Storitve />
+      <Storitve omejitev={3} />
 
       <p className="opomba">
         Pri svojem delu uporabljamo preverjene profesionalne proizvode.

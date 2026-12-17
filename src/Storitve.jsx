@@ -1,67 +1,34 @@
+import useStoritve from './useStoritve';
+import KarticaStoritve from './KarticaStoritve';
 
-const storitve = [
-  {
-    naziv: "Žensko striženje in fen",
-    opis: "Umivanje las, nega, striženje in oblikovanje pričeske.",
-    cena: "30 €",
-    prostaMesta: 3
-  },
-  {
-    naziv: "Moško klasično striženje",
-    opis: "Hitro in natančno striženje s škarjami ali strojčkom.",
-    cena: "18 €",
-    prostaMesta: 5
-  },
-  {
-    naziv: "Barvanje narastka",
-    opis: "Barvanje z nežnimi barvami brez amoniaka in nega.",
-    cena: "45 €",
-    prostaMesta: 0
-  },
-  {
-    naziv: "Prameni (Balayage)",
-    opis: "Naravni prehodi svetlih pramenov z zaščito las.",
-    cena: "75 €",
-    prostaMesta: 1
-  },
-  {
-    naziv: "Svečana večerna pričeska",
-    opis: "Oblikovanje spete pričeske za posebne priložnosti.",
-    cena: "40 €",
-    prostaMesta: 2
+function Storitve({ omejitev }) {
+
+  const { storitve, nalaganje, napaka } = useStoritve();
+
+  if (nalaganje) {
+    return <p>Nalaganje storitev...</p>;
   }
-];
 
-function Storitve() {
+  if (napaka) {
+    return <p style={{ color: "red" }}>{napaka}</p>;
+  }
+
+  if (storitve.length === 0) {
+    return <p>Trenutno ni storitev.</p>;
+  }
+
+  const prikazaneStoritve = omejitev
+    ? storitve.slice(0, omejitev)
+    : storitve;
+
   return (
-    <div id="seznam-storitev">
+    <div className="storitve-mreza">
 
-      {storitve.slice(0, 3).map((storitev) => (
-
-        <div className="kartica" key={storitev.naziv}>
-
-          <h3>{storitev.naziv}</h3>
-
-          <p>{storitev.opis}</p>
-
-          <p>
-            <strong>Cena:</strong> {storitev.cena}
-          </p>
-
-          <p>
-            {storitev.prostaMesta === 0 ? (
-              <span style={{ color: "#d9534f", fontWeight: "bold" }}>
-                Zasedeno
-              </span>
-            ) : (
-              <span style={{ color: "#28a745", fontWeight: "bold" }}>
-                Prosta mesta: {storitev.prostaMesta}
-              </span>
-            )}
-          </p>
-
-        </div>
-
+      {prikazaneStoritve.map((storitev) => (
+        <KarticaStoritve
+          key={storitev.id}
+          storitev={storitev}
+        />
       ))}
 
     </div>
